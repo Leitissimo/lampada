@@ -4,16 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lampada</title>
+    <link rel="icon" href="style/desligada.png">
 </head>
 <body>
     <link rel="stylesheet" href="style/style.css">
     <div class="container">
         <input id="input" type="text" placeholder="Peça desculpas!!!">
-        <img src="style/desligada.jpg" alt="lampada" id="lampada">
-        <div class="buttons">
+        <div class="luz">
+            <img src="style/desligada.png" alt="lampada" id="lampada">
+            <div class="buttons">
             <button id="ligar" onclick="ligar()">Ligar</button>
             <button id="desligar" onclick="desligar()">Desligar</button>
         </div>
+    </div>
     </div>
     <script src="script.js"></script>
 </body>
